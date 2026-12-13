@@ -1,27 +1,36 @@
-# TiendaFrontend
+# Tienda: frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.1.3.
+Frontend en Angular de una tienda de papelería con lista de deseos. Consume la API REST de [tienda-backend](https://github.com/yasminmontoya/tienda-backend), hecha en Spring Boot.
 
-## Development server
+## Funcionalidades
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- **Productos:** catálogo con imagen, precio y cantidad disponible; avisa cuando un producto no tiene stock.
+- **Lista de deseos:** agregar y quitar productos, con confirmación (SweetAlert2).
+- **Histórico:** registro con fecha de cada producto agregado o quitado de la lista de deseos.
 
-## Code scaffolding
+## Tecnologías
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Angular 16 · TypeScript · RxJS · SweetAlert2
 
-## Build
+## Estructura
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```
+src/app/
+├── components/   lista-productos, lista-deseos y lista-historico
+├── models/       Producto, Deseo e Histórico
+└── services/     Servicios que llaman a la API
+```
 
-## Running unit tests
+## Cómo ejecutarlo
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+1. Ten corriendo el backend [tienda-backend](https://github.com/yasminmontoya/tienda-backend) en `http://localhost:8080`.
+2. Ejecuta:
+   ```bash
+   npm install
+   npx ng serve
+   ```
+3. Abre `http://localhost:4200/`.
 
-## Running end-to-end tests
+## Autora
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Yasmin Montoya · [GitHub](https://github.com/yasminmontoya)
